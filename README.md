@@ -24,8 +24,6 @@ Below is an animation that visualizes the moves for a 3-disk Tower of Hanoi:
 
 ![Image](https://upload.wikimedia.org/wikipedia/commons/6/60/Tower_of_Hanoi_4.gif)
 
-![Image](https://i.ytimg.com/vi/rf6uf3jNjbo/maxresdefault.jpg)
-
 ![Image](https://www.tutorialspoint.com/data_structures_algorithms/images/tower_of_hanoi.gif)
 
 This GIF shows how disks move one by one from the left rod to the right rod, using the middle rod as a temporary holding place, **without ever placing a larger disk on a smaller one**.
